@@ -1,7 +1,7 @@
 FROM node:24-bookworm-slim
 
 ARG TARGETARCH
-ARG YTDLP_VERSION=2026.11.19.232656
+ARG YTDLP_VERSION=2026.12.10.232943
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl ffmpeg tini \
     && rm -rf /var/lib/apt/lists/* \
